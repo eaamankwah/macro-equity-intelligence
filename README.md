@@ -1,4 +1,4 @@
-# Macro-equity-intelligence project
+# Macro Equity Intelligence
 ## Financial Data Wrangling & Analysis Project
 
 > **Examining how U.S. macroeconomic conditions influence the stock price performance of major technology companies (AAPL, MSFT, GOOGL, AMZN, META) from 2015 to 2023.**
@@ -65,29 +65,14 @@ Two heterogeneous datasets — monthly stock prices and annual macroeconomic ind
 
 ## Repository Structure
 
-```
-data-wrangling-finance/
-│
-├── 📓 Data_Wrangling_Project_Completed.ipynb   # Main executable notebook (fully run)
-│
-├── 📂 data/
-│   ├── raw_stock_data.csv          # Raw monthly OHLCV (560 rows, pre-cleaning)
-│   ├── raw_econ_data.csv           # Raw annual macro indicators (9 rows, pre-cleaning)
-│   ├── clean_stock_data.csv        # Cleaned stock data post-wrangling
-│   ├── clean_econ_data.csv         # Cleaned economic data post-wrangling
-│   ├── combined_data.csv           # Final merged & feature-engineered dataset
-│   ├── finance_project.db          # SQLite database (5 tables)
-│   ├── dataset_links.txt           # Source URLs and API documentation
-│   ├── visual1_returns_vs_gdp_inflation.png
-│   ├── visual2_correlation_heatmap.png
-│   ├── visual3_per_ticker_returns.png
-│   ├── visual4_interactive_stock_trends.html
-│   └── visual5_return_vs_inflation.png
-│
-├──  Financial_Data_Wrangling_Report.docx     # Comprehensive project report
-├──  README.md                                # This file
-└──  Data_Wrangling_Project_Submission.zip    # Full submission package
-```
+macro-equity-intelligence/
+├── Data_Wrangling_Project_Completed.ipynb   # Main executable notebook
+├── Financial_Data_Wrangling_Report.pdf      # Project report (PDF)
+├── finance_project.db                       # SQLite database
+├── raw_stock_data.csv & raw_econ_data.csv   # Raw datasets
+├── dataset_links.txt                        # Source URLs and API docs
+├── visual4_interactive_stock_trends.html    # Interactive Plotly chart
+├── README.md, LICENSE, .gitignore           # Documentation & config
 
 ---
 
@@ -527,6 +512,8 @@ Four new variables were created to enrich the analysis:
 
 ---
 
+A full write-up of the methodology, results framing, business value, and limitations is available in [Macro Equity Intelligence Report](./Financial_Data_Wrangling_Report.pdf).
+
 ## Installation & Usage
 
 ### Prerequisites
@@ -538,8 +525,8 @@ Four new variables were created to enrich the analysis:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/data-wrangling-finance.git
-cd data-wrangling-finance
+git clone https://github.com/eaamankwah/macro-equity-intelligence.git
+cd macro-equity-intelligenc
 ```
 
 ### 2. Install Dependencies
